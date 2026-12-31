@@ -1,0 +1,20 @@
+{
+  "name": "gumiho-video-2d",
+  "version": "0.4.0",
+  "description": "Gumiho Video 2D: biến giọng đọc thành video hoạt hình người que điện ảnh. Hỏi ngôn ngữ video trước, cảnh 2D + 3D vẽ bằng code, tự đánh mốc thời gian bằng Whisper, 5 phong cách hình ảnh, nhạc và hiệu ứng tự tạo, 16:9 hoặc 9:16 từ 720p đến 4K.",
+  "author": {
+    "name": "Gumiho"
+  },
+  "keywords": [
+    "video",
+    "animation",
+    "faceless youtube",
+    "stick figure",
+    "explainer",
+    "whisper",
+    "three.js",
+    "motion graphics",
+    "vietnamese",
+    "gumiho"
+  ]
+}
